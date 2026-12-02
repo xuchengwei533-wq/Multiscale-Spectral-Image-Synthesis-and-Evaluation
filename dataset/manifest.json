@@ -1,0 +1,49 @@
+{
+  "assets": [
+    {
+      "filename": "FMB/test.zip",
+      "bytes": 215770349,
+      "sha256": "40776f5fe666bc5f43858f69d2781a498ab99f16c6e62f1d51c4989733ce1712"
+    },
+    {
+      "filename": "FMB/train.zip",
+      "bytes": 913506312,
+      "sha256": "2b17d9ef076c78ad9b418d73714e0a6fdef0b7444d4fb3d4e5fa25f91f1be9b0"
+    },
+    {
+      "filename": "LLVIP/LLVIP.zip.part01",
+      "bytes": 1400000000,
+      "sha256": "1c330330f8a812fa234b9ec8ed5d53df735b39989e08f8362715ad8f3e1b8492"
+    },
+    {
+      "filename": "LLVIP/LLVIP.zip.part02",
+      "bytes": 1400000000,
+      "sha256": "5c699b7bd1898961fe9c845d1185d7fb574b61ef1ed00eb3ec7a3d11cb2f0c97"
+    },
+    {
+      "filename": "LLVIP/LLVIP.zip.part03",
+      "bytes": 1203858172,
+      "sha256": "c0725a4570f6f143b049f44f8002eff52365bfe3c4a11d011d9a1bea86bff579"
+    },
+    {
+      "filename": "MFNet/MFNet-dataset-v1.zip",
+      "bytes": 749460178,
+      "sha256": "41bd75b8dee29fe37a21a6280fe2723336e22591589dedba46297d57c7d1611b"
+    },
+    {
+      "filename": "MSRS/MSRS.zip",
+      "bytes": 635975855,
+      "sha256": "0524fae059200bf93743d229d9995354f34cdd4d13cea86ec256f61f86c884a2"
+    }
+  ],
+  "reconstructed": {
+    "filename": "LLVIP/LLVIP.zip",
+    "bytes": 4003858172,
+    "sha256": "b3b55475c093ac54663c467859eb31a82b840b53a7196ad1887cb547e4518b45",
+    "parts_in_order": [
+      "LLVIP/LLVIP.zip.part01",
+      "LLVIP/LLVIP.zip.part02",
+      "LLVIP/LLVIP.zip.part03"
+    ]
+  }
+}
